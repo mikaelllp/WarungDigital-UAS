@@ -71,7 +71,7 @@ https://expo.dev/accounts/mikaelll/projects/warung-digital-uas/builds/ab5b8fb9-3
 
 Import project ke:
 
-https://snack.expo.dev/@mikaelll/warungdigital
+https://snack.expo.dev/@mikaelll/warungdigital-mikael
 ---
 
 ## 👤 Developer
