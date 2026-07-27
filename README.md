@@ -44,31 +44,6 @@
 
 ---
 
-## 📂 Struktur Project
-
-```text
-src
-├── components
-│   ├── EmptyState.js
-│   ├── ItemCard.js
-│   └── LoadingSpinner.js
-├── constants
-│   └── colors.js
-├── navigation
-│   └── AppNavigator.js
-├── screens
-│   ├── LoginScreen.js
-│   ├── KatalogScreen.js
-│   ├── ProductDetailScreen.js
-│   ├── KeranjangScreen.js
-│   ├── RiwayatScreen.js
-│   └── ProfilScreen.js
-└── services
-    └── storage.js
-```
-
----
-
 ## 🚀 Cara Menjalankan
 
 ```bash
@@ -86,11 +61,9 @@ Kemudian:
 
 ---
 
-## 📦 Build APK
+## 📦 Download APK
 
-```bash
-eas build -p android
-```
+https://expo.dev/accounts/mikaelll/projects/warung-digital-uas/builds/ab5b8fb9-39a1-409f-ac0b-369c77bac905
 
 ---
 
