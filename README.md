@@ -47,7 +47,7 @@
 ## 🚀 Cara Menjalankan
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/mikaelllp/WarungDigital-UAS.git>
 cd WarungDigital-UAS
 npm install
 npx expo start
