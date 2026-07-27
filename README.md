@@ -12,7 +12,7 @@
 
 | Login | Home Screen | Feature Screen |
 |:---:|:---:|:---:|
-| ![Login](login.png) | ![Home](home.png) | ![Feature](Feature.png) |
+| ![Login](login.png) | ![Home](home.png) | ![Feature](feature.png) |
 
 ---
 
